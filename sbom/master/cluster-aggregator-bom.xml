@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bom xmlns="http://cyclonedx.org/schema/bom/1.3" serialNumber="urn:uuid:31299190-9f88-412d-b2f9-6483d69d32e3" version="1">
+<bom xmlns="http://cyclonedx.org/schema/bom/1.3" serialNumber="urn:uuid:acc16cc7-c2fa-42ad-8abb-be67a85b65d8" version="1">
   <metadata>
-    <timestamp>2026-12-07T01:15:13.037812740Z</timestamp>
+    <timestamp>2026-12-07T01:21:29.670888576Z</timestamp>
     <tools>
       <tool>
         <vendor>CycloneDX</vendor>
@@ -109,19 +109,19 @@
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.21">
+    <component type="library" bom-ref="registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.22">
       <author>Zakarum &lt;zaq.dev@icloud.com></author>
       <name>allocator-api2</name>
-      <version>0.2.21</version>
+      <version>0.2.22</version>
       <description>Mirror of Rust's allocator API</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-256">683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923</hash>
+        <hash alg="SHA-256">57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014</hash>
       </hashes>
       <licenses>
         <expression>MIT OR Apache-2.0</expression>
       </licenses>
-      <purl>pkg:cargo/allocator-api2@0.2.21</purl>
+      <purl>pkg:cargo/allocator-api2@0.2.22</purl>
       <externalReferences>
         <reference type="documentation">
           <url>https://docs.rs/allocator-api2</url>
@@ -5891,7 +5891,7 @@
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#aho-corasick@1.1.5">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#memchr@2.8.3" />
     </dependency>
-    <dependency ref="registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.21" />
+    <dependency ref="registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.22" />
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#annotate-snippets@0.12.18">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#anstyle@1.0.14" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#memchr@2.8.3" />
@@ -6222,7 +6222,7 @@
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.44" />
     </dependency>
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.16.1">
-      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.21" />
+      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.22" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#equivalent@1.0.3" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#foldhash@0.2.0" />
     </dependency>
