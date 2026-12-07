@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bom xmlns="http://cyclonedx.org/schema/bom/1.3" serialNumber="urn:uuid:acc16cc7-c2fa-42ad-8abb-be67a85b65d8" version="1">
+<bom xmlns="http://cyclonedx.org/schema/bom/1.3" serialNumber="urn:uuid:23fd9447-a65b-4db0-8bbc-8268963843ea" version="1">
   <metadata>
-    <timestamp>2026-12-07T01:21:29.670888576Z</timestamp>
+    <timestamp>2026-12-07T01:25:26.775889442Z</timestamp>
     <tools>
       <tool>
         <vendor>CycloneDX</vendor>
@@ -2317,19 +2317,19 @@
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0">
+    <component type="library" bom-ref="registry+https://github.com/rust-lang/crates.io-index#itertools@0.15.0">
       <author>bluss</author>
       <name>itertools</name>
-      <version>0.14.0</version>
+      <version>0.15.0</version>
       <description>Extra iterator adaptors, iterator methods, free functions, and macros.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-256">2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285</hash>
+        <hash alg="SHA-256">8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc</hash>
       </hashes>
       <licenses>
         <expression>MIT OR Apache-2.0</expression>
       </licenses>
-      <purl>pkg:cargo/itertools@0.14.0</purl>
+      <purl>pkg:cargo/itertools@0.15.0</purl>
       <externalReferences>
         <reference type="documentation">
           <url>https://docs.rs/itertools/</url>
@@ -6359,7 +6359,7 @@
     </dependency>
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#ipnet@2.12.2" />
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#is_terminal_polyfill@1.70.2" />
-    <dependency ref="registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0">
+    <dependency ref="registry+https://github.com/rust-lang/crates.io-index#itertools@0.15.0">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#either@1.19.0" />
     </dependency>
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.19" />
@@ -6617,7 +6617,7 @@
     </dependency>
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#prost-derive@0.14.6">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104" />
-      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0" />
+      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#itertools@0.15.0" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.107" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#quote@1.0.47" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#syn@2.0.119" />
