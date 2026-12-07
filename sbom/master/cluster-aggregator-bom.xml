@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bom xmlns="http://cyclonedx.org/schema/bom/1.3" serialNumber="urn:uuid:5f777f21-fc92-45c4-952e-df4ae3ceec94" version="1">
+<bom xmlns="http://cyclonedx.org/schema/bom/1.3" serialNumber="urn:uuid:31299190-9f88-412d-b2f9-6483d69d32e3" version="1">
   <metadata>
-    <timestamp>2026-12-07T01:13:24.234374908Z</timestamp>
+    <timestamp>2026-12-07T01:15:13.037812740Z</timestamp>
     <tools>
       <tool>
         <vendor>CycloneDX</vendor>
@@ -2386,19 +2386,19 @@
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.43">
+    <component type="library" bom-ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.46">
       <author>Andrew Gallant &lt;jamslam@gmail.com></author>
       <name>jiff</name>
-      <version>0.2.43</version>
+      <version>0.2.46</version>
       <description>A date-time library that encourages you to jump into the pit of success.  This library is heavily inspired by the Temporal project. </description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-256">26699905cc795a23e3949585cc7ba3ee8ade090872a27e4316304a777297894a</hash>
+        <hash alg="SHA-256">175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f</hash>
       </hashes>
       <licenses>
         <expression>Unlicense OR MIT</expression>
       </licenses>
-      <purl>pkg:cargo/jiff@0.2.43</purl>
+      <purl>pkg:cargo/jiff@0.2.46</purl>
       <externalReferences>
         <reference type="documentation">
           <url>https://docs.rs/jiff</url>
@@ -6366,7 +6366,7 @@
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff-core@0.1.8">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#log@0.4.35" />
     </dependency>
-    <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.43">
+    <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.46">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff-core@0.1.8" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#log@0.4.35" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.229" />
@@ -6390,7 +6390,7 @@
     </dependency>
     <dependency ref="registry+https://github.com/rust-lang/crates.io-index#k8s-openapi@0.29.0">
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1" />
-      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.43" />
+      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.46" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154" />
     </dependency>
@@ -6406,7 +6406,7 @@
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#hyper-rustls@0.27.10" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#hyper-timeout@0.5.2" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.21" />
-      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.43" />
+      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.46" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jsonpath-rust@1.0.12" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#k8s-openapi@0.29.0" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#kube-core@5.1.0" />
@@ -6429,7 +6429,7 @@
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#derive_more@2.1.1" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#form_urlencoded@1.2.2" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#http@1.5.0" />
-      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.43" />
+      <dependency ref="registry+https://github.com/rust-lang/crates.io-index#jiff@0.2.46" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#json-patch@4.2.0" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#k8s-openapi@0.29.0" />
       <dependency ref="registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229" />
