@@ -89,7 +89,7 @@ async fn main() -> anyhow::Result<()> {
     // We use ring instead of aws-lc-rs
     rustls::crypto::ring::default_provider()
         .install_default()
-        .expect("Failed to install rustls crypto provider");
+        .map_err(|_| anyhow::anyhow!("Failed to install rustls crypto provider"))?;
 
     let mut reflector_tasks = JoinSet::new();
 

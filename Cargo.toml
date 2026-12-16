@@ -30,6 +30,8 @@ all = "deny"
 redundant_clone = "deny"
 wildcard_dependencies = "deny"
 unwrap_used = "deny"
+expect_used = "deny"
+indexing_slicing = "deny"
 unnecessary_semicolon = "deny"
 
 [workspace.lints.rustdoc]
