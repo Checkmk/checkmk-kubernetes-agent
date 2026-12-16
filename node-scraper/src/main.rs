@@ -34,7 +34,7 @@ async fn main() -> Result<()> {
     // We use ring instead of aws-lc-rs
     rustls::crypto::ring::default_provider()
         .install_default()
-        .expect("Failed to install rustls crypto provider");
+        .map_err(|_| anyhow::anyhow!("Failed to install rustls crypto provider"))?;
 
     // Client to communicate with the cluster aggregator; we allocate it just
     // once, up front, and share it between scrapers.

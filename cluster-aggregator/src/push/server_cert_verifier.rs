@@ -215,7 +215,10 @@ pub(super) fn client_config(
     let verifier = DisallowUuidCn::new(root_cert_store(root_cert_pem)?, crypto_provider)
         .map_err(ClientConfigError::ServerCertVerifier)?;
     let certificate_chain = certificates("agent certificate", agent_cert_pem)?;
-    let certificate_validity = client_certificate_validity(&certificate_chain[0])
+    let leaf_certificate = certificate_chain
+        .first()
+        .ok_or(ClientConfigError::MissingCertificate("agent certificate"))?;
+    let certificate_validity = client_certificate_validity(leaf_certificate)
         .map_err(ClientConfigError::InvalidClientCertificate)?;
     let private_key =
         PrivateKeyDer::from_pem_slice(private_key_pem.as_bytes()).map_err(|source| {
